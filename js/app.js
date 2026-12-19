@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded",()=>{
         const item=document.createElement("div");item.className="course-item elective-slot";
         const info=document.createElement("div");
         const name=document.createElement("strong");name.textContent=componentName(slot.component);info.appendChild(name);
-        const meta=document.createElement("small");meta.textContent="Cupo electivo · "+slot.credits+" créditos · puedes elegir una asignatura válida de este componente";info.appendChild(meta);
+        const meta=document.createElement("small");meta.textContent="Cupo electivo · puedes elegir una asignatura válida de este componente";info.appendChild(meta);
         const tag=document.createElement("span");tag.className="course-tag";tag.textContent="Electiva";
         item.append(info,tag);list.appendChild(item);
       });
