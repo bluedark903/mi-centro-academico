@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18243a">
+  <title>Mi Centro Académico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">M</span><span>Mi Centro<small>ACADÉMICO</small></span></a>
+    <p class="nav-label">ESPACIO PERSONAL</p>
+    <nav>
+      <a class="nav-link active" href="#inicio">▦ <span>Resumen general</span></a>
+      <a class="nav-link" href="#formaciones">▤ <span>Mis formaciones</span></a>
+      <a class="nav-link" href="#seguimiento">◷ <span>Seguimiento</span></a>
+    </nav>
+    <div class="sidebar-note"><span class="note-icon">✦</span><strong>Un paso a la vez.</strong><p>Organiza tu presente y construye tus metas académicas.</p></div>
+    <div class="sidebar-footer">TU ESPACIO DE ESTUDIO<br><span>Versión inicial · 2026</span></div>
+  </aside>
+  <main id="inicio" class="main">
+    <header class="topbar"><div><p class="eyebrow">PANEL PERSONAL</p><h1>Resumen general</h1></div><div class="today" id="today"></div></header>
+    <section class="welcome"><div><p class="eyebrow light">BIENVENIDA A TU ESPACIO</p><h2>Tus metas, más cerca.</h2><p>Un solo lugar para organizar tus estudios, revisar tu avance y planear lo que sigue.</p></div><div class="welcome-symbol">✧</div></section>
+    <section class="section" id="formaciones"><div class="section-heading"><div><p class="eyebrow">TU CAMINO ACADÉMICO</p><h2>Mis formaciones</h2></div><span class="muted">3 programas registrados</span></div>
+      <div class="program-grid">
+        <article class="program-card unad"><div class="card-top"><span class="program-icon">EN</span><span class="status">En curso</span></div><p class="institution">UNAD</p><h3>Licenciatura en Lenguas Extranjeras con Énfasis en Inglés</h3><p class="card-desc">Plan organizado en 10 periodos académicos.</p><div class="card-meta"><span>10 periodos</span><span>·</span><span>Pensum por completar</span></div><a href="#seguimiento" class="card-link" data-program="unad">Abrir seguimiento <span>→</span></a></article>
+        <article class="program-card fes u"><div class="card-top"><span class="program-icon">NI</span><span class="status">En curso</span></div><p class="institution">FESU</p><h3>Negocios Internacionales</h3><p class="card-desc">Formación por ciclos propedéuticos.</p><div class="card-meta"><span>10 semestres proyectados</span></div><a href="#seguimiento" class="card-link" data-program="fes u">Abrir seguimiento <span>→</span></a></article>
+        <article class="program-card sena"><div class="card-top"><span class="program-icon">MG</span><span class="status">En curso</span></div><p class="institution">SENA</p><h3>Desarrollo de Medios Gráficos Visuales</h3><p class="card-desc">Seguimiento por competencias y resultados de aprendizaje.</p><div class="card-meta"><span>Duración: 2 años y medio</span></div><a href="#seguimiento" class="card-link" data-program="sena">Abrir seguimiento <span>→</span></a></article>
+      </div>
+    </section>
+    <section class="section tracking" id="seguimiento"><div class="section-heading"><div><p class="eyebrow">ORGANIZACIÓN</p><h2>Seguimiento académico</h2></div></div>
+      <div class="tracking-grid"><article class="panel"><div class="panel-heading"><div><h3>Registro de notas</h3><p>Consulta y registra tus resultados por formación.</p></div><span class="panel-icon">✎</span></div><p class="empty-state">El espacio de notas estará disponible cuando terminemos de cargar y verificar los pensum.</p></article>
+      <article class="panel"><div class="panel-heading"><div><h3>Fechas y pagos</h3><p>Matrículas, cuotas y fechas importantes.</p></div><span class="panel-icon">▣</span></div><p class="empty-state">Aquí podrás llevar el control de pagos y recordatorios.</p></article></div>
+    </section>
+    <footer>Mi Centro Académico <span>·</span> Tus datos se guardan en este navegador.</footer>
+  </main>
+</body>
+</html>
