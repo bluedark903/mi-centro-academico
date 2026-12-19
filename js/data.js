@@ -46,43 +46,43 @@ window.ACADEMIC_DATA = {
         { name: "English Phonetics", code: "518014", credits: 2, component: "ES", mandatory: true, prerequisites: ["503438691", "518007"] },
         { name: "Ética de la Profesión Docente", code: "520025", credits: 3, component: "ES", mandatory: true, prerequisites: ["517022"] },
         { name: "Evaluación", code: "520026", credits: 3, component: "ES", mandatory: true, prerequisites: ["517022"] }
-      ], electiveSlots: [{ component: "EFC", credits: 2 }] },
+      ], electiveSlots: [{ component: "EFC" }] },
       { number: 5, referenceCredits: 18, courses: [
         { name: "Administración y Gestión Educativa", code: "500001", credits: 3, component: "ES", mandatory: true, prerequisites: ["520025"] },
         { name: "Didactics of English", code: "503438690", credits: 3, component: "ES", mandatory: true, prerequisites: ["518014", "518008"] },
         { name: "Enfoques Curriculares", code: "517021", credits: 3, component: "ES", mandatory: true, prerequisites: ["520026"] },
         { name: "Methodology in Foreign Language Teaching", code: "518005", credits: 3, component: "ES", mandatory: true, prerequisites: ["517020", "518008"] },
         { name: "English IV", code: "518009", credits: 3, component: "ES", mandatory: true, prerequisites: ["518008"] }
-      ], electiveSlots: [{ component: "IBC", credits: 3 }] },
+      ], electiveSlots: [{ component: "IBC" }] },
       { number: 6, referenceCredits: 17, courses: [
         { name: "Materials Design in EFL", code: "503438692", credits: 3, component: "ES", mandatory: true, prerequisites: ["503438690", "518009"] },
         { name: "Educación para la Transformación Social", code: "517027", credits: 3, component: "ES", mandatory: true, prerequisites: ["517021"] },
         { name: "Teaching English to Children, Adolescents and Adults", code: "518004", credits: 3, component: "ES", mandatory: true, prerequisites: ["518005"] },
         { name: "English V", code: "518010", credits: 3, component: "ES", mandatory: true, prerequisites: ["518009"] }
-      ], electiveSlots: [{ component: "EDES", credits: 2 }, { component: "IBC", credits: 3 }] },
+      ], electiveSlots: [{ component: "EDES" }, { component: "IBC" }] },
       { number: 7, referenceCredits: 17, courses: [
         { name: "Intercultural Competence in ELT", code: "503438693", credits: 3, component: "ES", mandatory: true, prerequisites: ["503438692", "518009"] },
         { name: "Escenarios Educativos Inclusivos", code: "517028", credits: 3, component: "ES", mandatory: true, prerequisites: ["517027"] },
         { name: "Technology in Foreign Language Teaching", code: "518006", credits: 3, component: "ES", mandatory: true, prerequisites: ["518004"] },
         { name: "English VI", code: "518011", credits: 3, component: "ES", mandatory: true, prerequisites: ["518010"] },
         { name: "Testing and Evaluation in ELT", code: "518023", credits: 3, component: "ES", mandatory: true, prerequisites: ["518004", "503438692"] }
-      ], electiveSlots: [{ component: "EDES", credits: 2 }] },
+      ], electiveSlots: [{ component: "EDES" }] },
       { number: 8, referenceCredits: 17, courses: [
         { name: "Investigación Educativa y Pedagógica", code: "517023", credits: 3, component: "ES", mandatory: true, prerequisites: ["517028"] },
         { name: "English VII: English Conversation", code: "518012", credits: 3, component: "ES", mandatory: true, prerequisites: ["518011"] },
         { name: "Integral Pedagogical Practice", code: "518018", credits: 3, component: "ES", mandatory: true, prerequisites: ["518006"] },
         { name: "Teacher Development", code: "518021", credits: 3, component: "ES", mandatory: true, prerequisites: ["518023"] }
-      ], electiveSlots: [{ component: "EDES", credits: 2 }, { component: "EDCU", credits: 3 }] },
+      ], electiveSlots: [{ component: "EDES" }, { component: "EDCU" }] },
       { number: 9, referenceCredits: 16, courses: [
         { name: "English VIII: Academic Writing", code: "503438694", credits: 3, component: "ES", mandatory: true, prerequisites: ["518012"] },
         { name: "Research Pedagogical Practice", code: "518019", credits: 3, component: "ES", mandatory: true, prerequisites: ["518018"] },
         { name: "Educational Research", code: "518024", credits: 3, component: "ES", mandatory: true, prerequisites: ["517023"] }
-      ], electiveSlots: [{ component: "EDES", credits: 3 }, { component: "EFC", credits: 1 }, { component: "EDCU", credits: 3 }] },
+      ], electiveSlots: [{ component: "EDES" }, { component: "EFC" }, { component: "EDCU" }] },
       { number: 10, referenceCredits: 12, courses: [
         { name: "Research Project", code: "503438695", credits: 3, component: "ES", mandatory: true, prerequisites: ["518024"] },
         { name: "Prácticas educativas mediadas por TIC", code: "517018", credits: 3, component: "ES", mandatory: true, prerequisites: ["518024"] },
         { name: "Pedagogical Practice in Online Environments", code: "518020", credits: 3, component: "ES", mandatory: true, prerequisites: ["518019"] }
-      ], electiveSlots: [{ component: "EDES", credits: 3 }] }
+      ], electiveSlots: [{ component: "EDES" }] }
     ],
     notes: [
       "Los cursos concretos de oferta electiva no se precargan: se muestran únicamente los cupos requeridos por componente.",
